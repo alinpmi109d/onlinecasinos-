@@ -1,0 +1,71 @@
+Convert this full content into HTML with style like this, but add a new color theme        
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+        }
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+        .title-box {
+            background: white;
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+            font-size: 36px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 34px;
+            color: #000000;
+        }
+        .blog-box {
+            background: white;
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        h2 {
+            margin-top: 30px;
+            font-size: 28px;
+            color: #4dc751;
+
+        }
+        p, li {
+            font-size: 16px;
+            color: #444;
+        }
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+    <style>
+        #progressBar{position:fixed;top:0;left:0;height:5px;width:0;background:#4CAF50;z-index:9999;}
+        .title-box{background:#4dc751 !important;}
+    </style>
+</head>
+
+<body>
+<div id="progressBar"></div>
+<script>
+window.addEventListener('scroll',function(){
+ let h=document.documentElement;
+ let sc=(h.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+ document.getElementById('progressBar').style.width=sc+'%';
+});
+</script>
+    <div class="container">
+
+        <div class="title-box">
+
+<h1>#</h1>
+         </div>
+         <div class="blog-box">     
+
+Add a single link to the entire content () using this keyword ()  once in the content with an href.
